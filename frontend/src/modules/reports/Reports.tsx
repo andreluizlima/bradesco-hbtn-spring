@@ -1,10 +1,10 @@
 import { useQuery } from '@tanstack/react-query';
 import { useRef, useEffect } from 'react';
-import { Chart, ArcElement, Tooltip, Legend } from 'chart.js';
+import { Chart, DoughnutController, ArcElement, Tooltip, Legend } from 'chart.js';
 import api from '../../services/api';
 import PageHeader from '../../components/ui/PageHeader';
 
-Chart.register(ArcElement, Tooltip, Legend);
+Chart.register(DoughnutController, ArcElement, Tooltip, Legend);
 
 export default function Reports() {
   const canvasRef = useRef<HTMLCanvasElement>(null);

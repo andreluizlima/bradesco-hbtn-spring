@@ -1,12 +1,12 @@
 import { useState, useEffect, useRef } from 'react';
-import { Chart, ArcElement, Tooltip, Legend } from 'chart.js';
+import { Chart, DoughnutController, ArcElement, Tooltip, Legend } from 'chart.js';
 import { useUiStore } from '../../store/ui.store';
 import api from '../../services/api';
 import PageHeader from '../../components/ui/PageHeader';
 import Button from '../../components/ui/Button';
 import FormField, { Input } from '../../components/ui/FormField';
 
-Chart.register(ArcElement, Tooltip, Legend);
+Chart.register(DoughnutController, ArcElement, Tooltip, Legend);
 
 function round(v: number, d=2) { return Math.round(v*10**d)/10**d; }
 

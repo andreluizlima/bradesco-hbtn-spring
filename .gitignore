@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+storage/uploads/*
+!storage/uploads/.gitkeep
+*.log
+.DS_Store
+*.tsbuildinfo
